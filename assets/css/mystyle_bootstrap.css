@@ -39,13 +39,13 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --site-danger-rgb: 220, 53, 69; /* EDIT: RGB channels matching danger colour */
 
   /* Backgrounds and text */
-  --site-body-bg: #97b2db; /* EDIT: overall page background */
-  --site-surface: #ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
-  --site-surface-muted: #f8fafc; /* EDIT: shaded sections, card headers, dropdown hover and footer */
-  --site-text: #212529; /* EDIT: default paragraph/body and table text */
-  --site-text-muted: #64748b; /* EDIT: subdued labels, footer text and .text-muted */
-  --site-heading: #111827; /* EDIT: all heading text (h1–h6), navbar brand */
-  --site-border: #dee2e6; /* EDIT: cards, forms, tables and component borders */
+  --site-body-bg: #513968; /* EDIT: overall page background */
+  --site-surface: #2a1434; /* EDIT: cards, forms, modals and accordion backgrounds */
+  --site-surface-muted: #828283c2; /* EDIT: shaded sections, card headers, dropdown hover and footer */
+  --site-text: #fbfae7; /* EDIT: default paragraph/body and table text */
+  --site-text-muted: #f7edd6; /* EDIT: subdued labels, footer text and .text-muted */
+  --site-heading: #ededd3; /* EDIT: all heading text (h1–h6), navbar brand */
+  --site-border: #1e122d; /* EDIT: cards, forms, tables and component borders */
   --site-link: #e91c4c;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
   --site-link-hover: #451ccc;; /* EDIT: hyperlinks on mouse hover */
 
@@ -258,7 +258,7 @@ button:focus-visible,
    F. NAVIGATION, NAVBARS, AND DROPDOWNS
    ======================================================================== */
 .navbar { --bs-navbar-brand-color: var(--site-heading); }
-.navbar-brand { font-weight: 700; }
+.navbar-brand { font-weight: 800; }
 /* Light navbar links: normal, hover and active colours from Section A. */
 .navbar-light, .navbar[data-bs-theme="light"] {
   --bs-navbar-color: var(--site-text);
@@ -277,7 +277,7 @@ button:focus-visible,
   --bs-dropdown-border-color: var(--site-border);
   --bs-dropdown-link-hover-bg: var(--site-surface-muted);
   --bs-dropdown-link-active-bg: var(--site-primary);
-  --bs-dropdown-link-active-color: #fff;
+  --bs-dropdown-link-active-color: #5b3dd4;
   --bs-dropdown-link-hover-color: var(--site-text);
 }
 
