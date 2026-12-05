@@ -261,7 +261,7 @@ button:focus-visible,
 .navbar-brand { font-weight: 800; }
 /* Light navbar links: normal, hover and active colours from Section A. */
 .navbar-light, .navbar[data-bs-theme="light"] {
-  --bs-navbar-color: var(--site-text);
+  --bs-navbar-color: red var(--site-text);
   --bs-navbar-hover-color: var(--site-primary);
   --bs-navbar-active-color: var(--site-primary);
 }
@@ -290,6 +290,7 @@ button:focus-visible,
   --bs-card-border-color: var(--site-border);
   --bs-card-border-radius: var(--site-radius-lg);
 }
+
 .card-header { background-color: var(--site-surface-muted); }
 /* Accordion panels: surfaces/borders and expanded/focus states; EDIT HERE (0.1): expanded panel tint opacity. */
 .accordion {
