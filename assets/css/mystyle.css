@@ -13,5 +13,6 @@
 
 /* ADD SPACE UNDER CARDS*/
 .card-space{
-  margin-bottom:20px!important;
+  margin-bottom:20px;
+  margin-right:10px!important;
   }
