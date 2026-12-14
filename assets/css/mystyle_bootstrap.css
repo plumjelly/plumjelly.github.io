@@ -20,7 +20,7 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
 :root{
   /* Brand palette */
   --site-primary: #64c142; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: #59359a; /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary-hover: #9282ae; /* EDIT: primary hover colour; hovered buttons and links */
   --site-primary-active: #4b2b83; /* EDIT: pressed/selected primary button colour */
   --site-primary-rgb: 100, 193, 66; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
   --site-secondary: #64748b; /* EDIT: secondary brand colour; secondary buttons and utility classes */
@@ -277,7 +277,7 @@ button:focus-visible,
   --bs-dropdown-border-color: var(--site-border);
   --bs-dropdown-link-hover-bg: var(--site-surface-muted);
   --bs-dropdown-link-active-bg: var(--site-primary);
-  --bs-dropdown-link-active-color: #5b3dd4;
+  --bs-dropdown-link-active-color: #645796;
   --bs-dropdown-link-hover-color: var(--site-text);
 }
 

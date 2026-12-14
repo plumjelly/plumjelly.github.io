@@ -1,18 +1,58 @@
 
-/* OVERWRITE NAVBAR BACKGROUND */
+/* ===== OVERWRITE NAVBAR BACKGROUND =====*/
 .new-nav-background{
     background-color:rgb(57, 34, 67) !important;
 }
 
-/* ADD HOVER EFFECT TO CARDS*/
+/* ======== CARD CUSTOMIZATION ======== */
+/* ADD HOVER EFFECT TO CARDS */
 .hover-lift-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     transition: transform 0.3s ease, box-shadow 0.3s ease !important;
 }
-
-/* ADD SPACE UNDER CARDS*/
+/* ADD SPACE UNDER CARDS */
 .card-space{
   margin-bottom:20px;
-  margin-right:10px!important;
+  margin-right:20px!important;
   }
+
+/* ===== POEM FORMATTING ===== */ 
+p.ex1 {
+ margin-bottom: 25px;
+}
+
+/* ====== IMAGE CAROUSEL ====== */
+.carousel {
+  list-style: none;
+  padding: 1rem;
+  margin: 5rem;
+
+  display: grid;
+  gap: 2rem;
+  grid-auto-flow: column;
+  grid-auto-columns: 40%;
+
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-snap-stop: always;
+  scroll-behavior: smooth;
+  
+  > li {
+    scroll-snap-align: center;
+  }
+
+  &::-webkit-scroll-button(left) {
+    content: "⬅" / "Scroll Left";
+    
+  }
+  
+  &::-webkit-scroll-button(right) {
+    content: "⮕" / "Scroll Right";
+  }
+
+  &::scroll-button(*):focus-visible {
+    outline-offset: 5px;
+  }
+
+}
