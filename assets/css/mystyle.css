@@ -13,18 +13,27 @@
 }
 /* ADD SPACE UNDER CARDS */
 .card-space{
-  margin-bottom:20px;
-  margin-right:20px!important;
+ margin-right:20px;
+ margin-bottom:20px!important;
   }
+
+/* ====== CONTAINERS ====== */
+.container-custom {
+  background-color: var(--container-bg-color);
+  border: 4px solid var(--container-border-color);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 20px;
+}
 
 /* ===== POEM FORMATTING ===== */ 
 p.ex1 {
- margin-bottom: 25px;
+ margin-bottom: 25px !important;
 }
 
 /* ====== IMAGE CAROUSEL ====== */
-.carousel {
-  list-style: none;
+.carousel{
+  list-style-type: style none;
   padding: 1rem;
   margin: 5rem;
 
@@ -44,15 +53,55 @@ p.ex1 {
 
   &::-webkit-scroll-button(left) {
     content: "⬅" / "Scroll Left";
-    
   }
   
   &::-webkit-scroll-button(right) {
     content: "⮕" / "Scroll Right";
   }
 
-  &::scroll-button(*):focus-visible {
+  &::-webkit-scroll-button(*):focus-visible {
     outline-offset: 5px;
-  }
-
+  } 
 }
+
+.card-item {
+   background: var(--card-bg-color);
+   border: 4px solid var(--card-border-color);
+   border-radius: 1rem;
+   padding: 1.5rem;
+}
+.carousel2 {
+position: relative; 
+width: 600px;
+max-width: 100%;
+margin-top: 1rem;
+} 
+.carousel-track {
+display: flex;
+overflow-x: auto;
+border-radius: 10px;
+}
+.carousel .media img {
+width: 100%;
+max-width: none;
+aspect-ratio: 16 / 9; 
+object-fit: cover;
+}
+.carousel-btn {
+position: absolute;
+top: 50%;
+transform: translateY(-50%);
+z-index: 2; 
+width: 2.25rem;
+height: 2.25rem;
+border: none;
+border-radius: 50%;
+background: rgba(0, 0, 0, 0.55);
+color: #fff;
+font-size: 1.4rem;
+line-height: 1;
+cursor: pointer;
+}
+.carousel-btn:hover { background: rgba(0, 0, 0, 0.8); }
+.carousel-btn.prev { left: .5rem; }
+.carousel-btn.next { right: .5rem; }
