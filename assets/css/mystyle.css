@@ -1,7 +1,46 @@
 
+/* ======= TYPEFACE ======== */
+@font-face {
+    font-family: "first-reign-bold";
+    src: url(../fonts/first-reign-font/FirstReignPersonalUseOnlyBold-4BlRp.otf) format("opentype");
+}
+@font-face {
+    font-family: "Caudex";
+    src: url(../fonts/caudex/Caudex-Regular.ttf) format("truetype");
+}
+@font-face {
+    font-family: "Fondamento";
+    src: url(../fonts/fondamento/Fondamento-Regular.ttf) format("truetype");
+}
+@font-face {
+    font-family: "almendra";
+    src: url(../fonts/almendra-display/AlmendraDisplay-Regular.ttf) format("truetype");
+}
+@font-face {
+    font-family: "bellefair";
+    src: url(../fonts/bellefair/Bellefair-Regular.ttf) format("truetype");
+    
+}
+.nav-link {
+    font-family: "Fondamento", serif;
+    font-weight: 700;
+    font-style: normal !important;
+}
+
+
+.display-1, .display-2, .display-3, .display-4 {
+    font: "first-reign-bold", serif !important;
+    font-weight: 700;
+    
+}
+
+.navbar-brand {
+    font-family: "first-reign-bold", serif !important;
+}
+
 /* ===== OVERWRITE NAVBAR BACKGROUND =====*/
 .new-nav-background{
-    background-color:rgb(57, 34, 67) !important;
+    background-color:#452D4E !important;
 }
 
 /* ======== CARD CUSTOMIZATION ======== */
@@ -70,38 +109,3 @@ p.ex1 {
    border-radius: 1rem;
    padding: 1.5rem;
 }
-.carousel2 {
-position: relative; 
-width: 600px;
-max-width: 100%;
-margin-top: 1rem;
-} 
-.carousel-track {
-display: flex;
-overflow-x: auto;
-border-radius: 10px;
-}
-.carousel .media img {
-width: 100%;
-max-width: none;
-aspect-ratio: 16 / 9; 
-object-fit: cover;
-}
-.carousel-btn {
-position: absolute;
-top: 50%;
-transform: translateY(-50%);
-z-index: 2; 
-width: 2.25rem;
-height: 2.25rem;
-border: none;
-border-radius: 50%;
-background: rgba(0, 0, 0, 0.55);
-color: #fff;
-font-size: 1.4rem;
-line-height: 1;
-cursor: pointer;
-}
-.carousel-btn:hover { background: rgba(0, 0, 0, 0.8); }
-.carousel-btn.prev { left: .5rem; }
-.carousel-btn.next { right: .5rem; }
