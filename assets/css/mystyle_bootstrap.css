@@ -39,20 +39,20 @@ mystyle_bootstrap.css — Bootstrap 5.3 Website Theme Overrides
   --site-danger-rgb: 220, 53, 69; /* EDIT: RGB channels matching danger colour */
 
   /* Backgrounds and text */
-  --site-body-bg: #5e4872; /* EDIT: overall page background */
-  --site-surface: #5d4665; /* EDIT: cards, forms, modals and accordion backgrounds */
+  --site-body-bg: #493954; /* EDIT: overall page background */
+  --site-surface: #3F244A; /* EDIT: cards, forms, modals and accordion backgrounds */
   --site-surface-muted: #828283c2; /* EDIT: shaded sections, card headers, dropdown hover and footer */
-  --site-text: #fbfae7; /* EDIT: default paragraph/body and table text */
-  --site-text-muted: #f7edd6; /* EDIT: subdued labels, footer text and .text-muted */
+  --site-text: #E7E8DA; /* EDIT: default paragraph/body and table text */
+  --site-text-muted: #B5B5B0; /* EDIT: subdued labels, footer text and .text-muted */
   --site-heading: #121211; /* EDIT: all heading text (h1–h6), navbar brand */
-  --site-border: #39313c; /* EDIT: cards, forms, tables and component borders */
+  --site-border: #2C1436; /* EDIT: cards, forms, tables and component borders */
   --site-link: #17de4f;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
   --site-link-hover: #17de4f;; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
   --site-font: "bellefair", -apple-system, "bellefair", Arial, sans-serif; /* EDIT: body text font stack, form and Bootstrap body font */
-  --site-heading-font: "first-reign-bold", serif; /* EDIT: font for headings h1–h6 */
-  --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
+  --site-heading-font: "fondamento", serif; /* EDIT: font for headings h1–h6 */
+  --site-base-size: 1.25rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
   --site-h1-size: clamp(2rem, 4vw, 3rem); /* EDIT: H1 heading size, responsive via clamp() */
   --site-h2-size: clamp(1.75rem, 3vw, 2.5rem); /* EDIT: H2 heading size, responsive via clamp() */
@@ -113,7 +113,7 @@ body {
   color: var(--site-text);
   background: var(--site-body-bg);
 }
-* Headings: typography and colour for HTML headings and Bootstrap .h1–.h6; edit Section A (line-height is 1.2 here). */
+/* Headings: typography and colour for HTML headings and Bootstrap .h1–.h6; edit Section A (line-height is 1.2 here).*/
 
 .h1, .h2, .h3, .h4, .h5, .h6 {
   font-family: var(--site-heading-font);
@@ -323,6 +323,7 @@ button:focus-visible,
 .table {
   --bs-table-color: var(--site-text);
   --bs-table-border-color: var(--site-border);
+  --bs-table-bg: var(--site-surface);
 }
 /* Primary-tinted tables: EDIT HERE (0.12–0.22): background, stripe, hover and active tint strengths. */
 .table-primary {
@@ -363,7 +364,7 @@ button:focus-visible,
 .site-radius-lg { border-radius: var(--site-radius-lg); }
 /* Optional footer style: background, muted text and top border. */
 .site-footer {
-  background-color: var(--site-surface-muted);
+  background-color:#2C1436 !important;
   color: var(--site-text-muted);
   border-top: 1px solid var(--site-border);
 }

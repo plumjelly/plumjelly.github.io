@@ -1,5 +1,5 @@
 
-/* ======= TYPEFACE ======== */
+/* ======= HOSTING FONTS ======== */
 @font-face {
     font-family: "first-reign-bold";
     src: url(../fonts/first-reign-font/FirstReignPersonalUseOnlyBold-4BlRp.otf) format("opentype");
@@ -21,27 +21,43 @@
     src: url(../fonts/bellefair/Bellefair-Regular.ttf) format("truetype");
     
 }
+
+/* ======= TYPEFACE ========*/
+
 .nav-link {
     font-family: "Fondamento", serif;
     font-weight: 700;
     font-style: normal !important;
 }
 
+h1.margin {
+    margin-right: 4%;
+    margin-left: 4%;
+    margin-bottom: 2.5%;
+    margin-top: 2.5% !important;
+}
+h1.font1 {
+    font-family: "first-reign-bold", serif;
+}
 
-.display-1, .display-2, .display-3, .display-4 {
-    font: "first-reign-bold", serif !important;
-    font-weight: 700;
-    
+h1.font2, h2.font2, h3.font2, h4.font2, h5.font2, h6.font2 {
+    font-family: "Fondamento", serif !important;  
+}
+
+h1.warp, h2.warp, h3.warp, h4.warp, h5.warp, h6.warp {
+    color:  var(--site-primary)
 }
 
 .navbar-brand {
-    font-family: "first-reign-bold", serif !important;
+    font-family: "first-reign-bold", serif;
+    color:var(--site-text)  !important;
 }
 
 /* ===== OVERWRITE NAVBAR BACKGROUND =====*/
 .new-nav-background{
-    background-color:#452D4E !important;
+    background-color:#2C1436 !important;
 }
+
 
 /* ======== CARD CUSTOMIZATION ======== */
 /* ADD HOVER EFFECT TO CARDS */
@@ -64,48 +80,31 @@
   padding: 1.5rem;
   margin-bottom: 20px;
 }
+ .center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1%;
+}
 
 /* ===== POEM FORMATTING ===== */ 
 p.ex1 {
  margin-bottom: 25px !important;
 }
 
-/* ====== IMAGE CAROUSEL ====== */
-.carousel{
-  list-style-type: style none;
-  padding: 1rem;
-  margin: 5rem;
-
-  display: grid;
-  gap: 2rem;
-  grid-auto-flow: column;
-  grid-auto-columns: 40%;
-
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-snap-stop: always;
-  scroll-behavior: smooth;
-  
-  > li {
-    scroll-snap-align: center;
-  }
-
-  &::-webkit-scroll-button(left) {
-    content: "⬅" / "Scroll Left";
-  }
-  
-  &::-webkit-scroll-button(right) {
-    content: "⮕" / "Scroll Right";
-  }
-
-  &::-webkit-scroll-button(*):focus-visible {
-    outline-offset: 5px;
-  } 
+/* ============= IMAGE BORDERS =========*/
+.border-img1 {
+  border: 3px solid #2B2834;
+  border-radius: 10px !important;
+}
+.border-img2 {
+  border: 2px solid #2B2834;
+  border-radius: 10px !important;
+  margin-top: 3%;
 }
 
-.card-item {
-   background: var(--card-bg-color);
-   border: 4px solid var(--card-border-color);
-   border-radius: 1rem;
-   padding: 1.5rem;
+/* Rounded border */
+hr.rounded {
+  border-top: 4px solid #53dc4a;
+  border-radius: 2px;
 }
